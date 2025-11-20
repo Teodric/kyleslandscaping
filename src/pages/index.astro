@@ -2,6 +2,7 @@
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Chatbot from '../components/Chatbot.astro';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 ---
 
@@ -13,38 +14,159 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 	<body>
 		<Header />
 		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to <a href="https://docs.astro.build/"
-					>read the docs
-				</a> or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out <a
-					href="https://github.com/Charca/astro-blog-template"
-					>astro-blog-template
-				</a> by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
+			<!-- Hero Section -->
+			<section class="hero-section">
+				<div class="hero-background"></div>
+				<div class="hero-content">
+					<h1 class="hero-title">Kyle's Landscaping</h1>
+					<p class="hero-subtitle">Transforming outdoor spaces with precision, style, and innovation</p>
+					<a href="#contact" class="btn-primary">Get Free Quote</a>
+				</div>
+			</section>
+
+			<!-- Services Section -->
+			<section id="services" class="section">
+				<h2 class="section-title">Our Services</h2>
+				<div class="grid">
+					<div class="card">
+						<img src="/landscaping-1.jpg" alt="Landscape Design" />
+						<h3>Landscape Design</h3>
+						<p>Custom landscape designs tailored to your vision and property. We create stunning outdoor spaces that blend beauty with functionality.</p>
+					</div>
+					<div class="card">
+						<img src="/landscaping-2.jpg" alt="Lawn Maintenance" />
+						<h3>Lawn Maintenance</h3>
+						<p>Professional lawn care services to keep your grass healthy, green, and perfectly manicured year-round.</p>
+					</div>
+					<div class="card">
+						<img src="/landscaping-3.jpg" alt="Hardscaping" />
+						<h3>Hardscaping</h3>
+						<p>Patios, walkways, retaining walls, and more. We build durable, beautiful hardscape features that enhance your property.</p>
+					</div>
+					<div class="card">
+						<img src="/landscaping-4.jpg" alt="Tree & Shrub Care" />
+						<h3>Tree & Shrub Care</h3>
+						<p>Expert pruning, trimming, and maintenance to keep your trees and shrubs healthy and beautiful.</p>
+					</div>
+					<div class="card">
+						<img src="/landscaping-5.jpg" alt="Irrigation Systems" />
+						<h3>Irrigation Systems</h3>
+						<p>Smart irrigation solutions that save water and keep your landscape thriving with efficient, automated systems.</p>
+					</div>
+					<div class="card">
+						<img src="/landscaping-6.jpg" alt="Seasonal Cleanup" />
+						<h3>Seasonal Cleanup</h3>
+						<p>Comprehensive seasonal services including leaf removal, spring cleanup, and winter preparation.</p>
+					</div>
+				</div>
+			</section>
+
+			<!-- Gallery Section -->
+			<section id="gallery" class="section" style="background: rgb(var(--gray-darker));">
+				<h2 class="section-title">Our Work</h2>
+				<div class="gallery-grid">
+					<div class="gallery-item">
+						<img src="/gallery-1.jpg" alt="Landscaping project 1" />
+					</div>
+					<div class="gallery-item">
+						<img src="/gallery-2.jpg" alt="Landscaping project 2" />
+					</div>
+					<div class="gallery-item">
+						<img src="/gallery-3.jpg" alt="Landscaping project 3" />
+					</div>
+					<div class="gallery-item">
+						<img src="/gallery-4.jpg" alt="Landscaping project 4" />
+					</div>
+					<div class="gallery-item">
+						<img src="/gallery-5.jpg" alt="Landscaping project 5" />
+					</div>
+					<div class="gallery-item">
+						<img src="/gallery-6.jpg" alt="Landscaping project 6" />
+					</div>
+				</div>
+			</section>
+
+			<!-- Contact Section -->
+			<section id="contact" class="section">
+				<h2 class="section-title">Get In Touch</h2>
+				<div style="max-width: 600px; margin: 0 auto; text-align: center;">
+					<p style="font-size: 1.2em; margin-bottom: 2em; color: rgb(var(--gray-light));">
+						Ready to transform your outdoor space? Contact us today for a free consultation and quote.
+					</p>
+					<div style="display: flex; flex-direction: column; gap: 1.5em; align-items: center;">
+						<a href="tel:+1234567890" class="btn-primary" style="display: inline-block;">
+							Call Us: (555) 123-4567
+						</a>
+						<a href="mailto:info@kyleslandscaping.com" class="btn-primary" style="display: inline-block; background: transparent; border: 2px solid var(--accent);">
+							Email Us
+						</a>
+					</div>
+				</div>
+			</section>
 		</main>
 		<Footer />
+		<Chatbot />
 	</body>
 </html>
+
+<style>
+	.hero-background {
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		background: linear-gradient(135deg, rgba(0, 0, 0, 0.9) 0%, rgba(31, 41, 55, 0.9) 100%),
+			url('/hero-landscaping.jpg');
+		background-size: cover;
+		background-position: center;
+		opacity: 0.4;
+		z-index: 1;
+	}
+
+	.hero-section {
+		position: relative;
+		min-height: 100vh;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		overflow: hidden;
+	}
+
+	.hero-content {
+		position: relative;
+		z-index: 2;
+		text-align: center;
+		padding: 2em;
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	.hero-title {
+		font-size: clamp(2.5em, 8vw, 5em);
+		font-weight: 700;
+		margin-bottom: 0.5em;
+		background: linear-gradient(135deg, rgb(var(--gray-light)) 0%, var(--accent-light) 100%);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		background-clip: text;
+		text-shadow: var(--red-glow);
+		line-height: 1.1;
+	}
+
+	.hero-subtitle {
+		font-size: clamp(1.2em, 3vw, 1.8em);
+		color: rgb(var(--gray-light));
+		margin-bottom: 2em;
+		opacity: 0.95;
+		max-width: 800px;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	@media (max-width: 768px) {
+		.hero-section {
+			min-height: 80vh;
+		}
+	}
+</style>

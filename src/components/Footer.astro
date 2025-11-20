@@ -3,7 +3,28 @@ const today = new Date();
 ---
 
 <footer>
-	&copy; {today.getFullYear()} Your name here. All rights reserved.
+	<div class="footer-content">
+		<div class="footer-section">
+			<h3>Kyle's Landscaping</h3>
+			<p>Transforming outdoor spaces with precision and style.</p>
+		</div>
+		<div class="footer-section">
+			<h4>Contact</h4>
+			<p>Phone: (555) 123-4567</p>
+			<p>Email: info@kyleslandscaping.com</p>
+		</div>
+		<div class="footer-section">
+			<h4>Services</h4>
+			<ul>
+				<li>Landscape Design</li>
+				<li>Lawn Maintenance</li>
+				<li>Hardscaping</li>
+				<li>Tree & Shrub Care</li>
+			</ul>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		&copy; {today.getFullYear()} Kyle's Landscaping. All rights reserved.
 	<div class="social-links">
 		<a href="https://m.webtoo.ls/@astro" target="_blank">
 			<span class="sr-only">Follow Astro on Mastodon</span>
@@ -41,10 +62,42 @@ const today = new Date();
 </footer>
 <style>
 	footer {
-		padding: 2em 1em 6em 1em;
-		background: linear-gradient(var(--gray-gradient)) no-repeat;
+		padding: 4em 2em 2em 2em;
+		background: rgb(var(--gray-darker));
+		border-top: 1px solid rgba(220, 38, 38, 0.2);
+		color: rgb(var(--gray-light));
+	}
+	.footer-content {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 3em;
+		max-width: 1200px;
+		margin: 0 auto 2em;
+	}
+	.footer-section h3 {
+		color: var(--accent-light);
+		margin-bottom: 1em;
+		font-size: 1.5em;
+	}
+	.footer-section h4 {
+		color: rgb(var(--gray-light));
+		margin-bottom: 1em;
+		font-size: 1.2em;
+	}
+	.footer-section ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	.footer-section ul li {
+		margin-bottom: 0.5em;
 		color: rgb(var(--gray));
+	}
+	.footer-bottom {
 		text-align: center;
+		padding-top: 2em;
+		border-top: 1px solid rgba(220, 38, 38, 0.1);
+		color: rgb(var(--gray));
 	}
 	.social-links {
 		display: flex;
@@ -54,9 +107,10 @@ const today = new Date();
 	}
 	.social-links a {
 		text-decoration: none;
-		color: rgb(var(--gray));
+		color: rgb(var(--gray-light));
+		transition: color 0.3s ease;
 	}
 	.social-links a:hover {
-		color: rgb(var(--gray-dark));
+		color: var(--accent-light);
 	}
 </style>

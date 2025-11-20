@@ -1,62 +1,92 @@
 ---
-import Layout from '../layouts/BlogPost.astro';
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Chatbot from '../components/Chatbot.astro';
+import { SITE_TITLE } from '../consts';
 ---
 
-<Layout
-	title="About Me"
-	description="Lorem ipsum dolor sit amet"
-	pubDate={new Date('August 08 2021')}
-	heroImage="/blog-placeholder-about.jpg"
->
-	<p>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-		labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo
-		viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam
-		adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus
-		et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus
-		vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque
-		sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
-	</p>
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={`About Us - ${SITE_TITLE}`} description="Learn about Kyle's Landscaping - professional landscaping services with a modern approach." />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section class="section" style="padding-top: 8em;">
+				<div style="max-width: 900px; margin: 0 auto;">
+					<h1 class="section-title" style="text-align: left; margin-bottom: 2em;">About Kyle's Landscaping</h1>
+					
+					<div style="margin-bottom: 3em;">
+						<img src="/landscaping-1.jpg" alt="Kyle's Landscaping team" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px; margin-bottom: 2em;" />
+					</div>
 
-	<p>
-		Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non
-		tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non
-		blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna
-		porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis
-		massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc.
-		Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis
-		bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra
-		massa massa ultricies mi.
-	</p>
+					<div style="color: rgb(var(--gray-light)); line-height: 1.8;">
+						<p style="font-size: 1.2em; margin-bottom: 1.5em;">
+							At Kyle's Landscaping, we're passionate about transforming outdoor spaces into stunning, functional environments that reflect your unique style and enhance your property's value.
+						</p>
 
-	<p>
-		Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl
-		suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet
-		nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae
-		turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem
-		dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat
-		semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus
-		vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum
-		facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam
-		vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla
-		urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
-	</p>
+						<p style="margin-bottom: 1.5em;">
+							With years of experience in the landscaping industry, we combine traditional craftsmanship with modern design principles and cutting-edge techniques. Our team of skilled professionals brings expertise in landscape design, hardscaping, lawn maintenance, and sustainable landscaping practices.
+						</p>
 
-	<p>
-		Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper
-		viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc
-		scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur
-		gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus
-		pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim
-		blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id
-		cursus metus aliquam eleifend mi.
-	</p>
+						<h2 style="color: var(--accent-light); margin-top: 2em; margin-bottom: 1em; font-size: 2em;">Our Mission</h2>
+						<p style="margin-bottom: 1.5em;">
+							Our mission is to deliver exceptional landscaping services that exceed expectations. We believe every outdoor space has the potential to be extraordinary, and we're committed to bringing that vision to life through innovative design, quality materials, and meticulous attention to detail.
+						</p>
 
-	<p>
-		Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta
-		nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam
-		tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci
-		ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar
-		proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
-	</p>
-</Layout>
+						<h2 style="color: var(--accent-light); margin-top: 2em; margin-bottom: 1em; font-size: 2em;">Why Choose Us</h2>
+						<ul style="margin-bottom: 1.5em; padding-left: 1.5em;">
+							<li style="margin-bottom: 0.75em;">Experienced professionals with a passion for excellence</li>
+							<li style="margin-bottom: 0.75em;">Modern, futuristic approach to landscape design</li>
+							<li style="margin-bottom: 0.75em;">Sustainable and eco-friendly practices</li>
+							<li style="margin-bottom: 0.75em;">Comprehensive services from design to maintenance</li>
+							<li style="margin-bottom: 0.75em;">Commitment to customer satisfaction</li>
+							<li style="margin-bottom: 0.75em;">Competitive pricing and transparent quotes</li>
+						</ul>
+
+						<p style="margin-bottom: 1.5em;">
+							Whether you're looking to create a serene backyard retreat, enhance your commercial property's curb appeal, or maintain a pristine lawn, Kyle's Landscaping is here to help. We work closely with each client to understand their vision and deliver results that transform their outdoor spaces.
+						</p>
+
+						<div style="margin-top: 3em; padding: 2em; background: rgb(var(--gray-darker)); border: 1px solid rgba(220, 38, 38, 0.2); border-radius: 8px;">
+							<h3 style="color: var(--accent-light); margin-bottom: 1em;">Ready to Get Started?</h3>
+							<p style="margin-bottom: 1.5em;">
+								Contact us today for a free consultation and quote. Let's discuss how we can transform your outdoor space into something extraordinary.
+							</p>
+							<a href="/#contact" class="btn-primary">Get Your Free Quote</a>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+		<Footer />
+		<Chatbot />
+	</body>
+</html>
+
+<style>
+	.btn-primary {
+		display: inline-block;
+		padding: 1em 2.5em;
+		background: var(--accent);
+		color: white;
+		border: 2px solid var(--accent);
+		border-radius: 4px;
+		font-size: 1.1em;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 1px;
+		transition: all 0.3s ease;
+		box-shadow: var(--red-glow);
+		text-decoration: none;
+	}
+
+	.btn-primary:hover {
+		background: var(--accent-dark);
+		border-color: var(--accent-dark);
+		box-shadow: 0 0 30px rgba(220, 38, 38, 0.5), 0 0 60px rgba(220, 38, 38, 0.3);
+		transform: translateY(-2px);
+	}
+</style>
